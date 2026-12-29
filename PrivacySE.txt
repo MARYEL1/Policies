@@ -1,0 +1,38 @@
+Integritetspolicy för Gifter
+
+Gäller från 19 november 2026
+
+Gifter samlar inte in någon data om dig. Det finns inget konto, ingen analys, ingen reklam och ingen spårning. Utvecklaren har ingen server som tar emot dina uppgifter.
+
+Vad Gifter sparar
+Personerna, presenterna, idéerna, anteckningarna, bilderna, tillfällena och presenthistoriken du lägger till. De sparas på din enhet och, när iCloud är på, synkas via ditt privata iCloud-konto som Apple driver enligt Apples integritetspolicy (https://www.apple.com/se/legal/privacy/). Utvecklaren kan inte se eller komma åt dem.
+
+Delade önskelistor
+Om du delar en lista gör Apples iCloud-delning listans innehåll tillgängligt för dem du bjuder in, och deras ändringar kommer tillbaka till dig. Du väljer vem som bjuds in och kan sluta dela när du vill. De du bjuder in ser namnet på ditt Apple-konto så som iCloud visar det.
+
+Spara från Safari
+När du delar en webbsida till Gifter laddas sidan för att föreslå en titel och ett pris, precis som i en webbläsare. Inget annat skickas.
+
+Påminnelser
+Påminnelser om födelsedagar och tillfällen schemaläggs på din enhet. De skickas inte via någon server.
+
+Bilder och kamera
+Gifter läser bara de bilder du väljer, och använder kameran bara när du själv tar en bild till en present.
+
+Köp
+Köp och prenumerationer hanteras av Apple. Utvecklaren får inga betaluppgifter eller personuppgifter från dem.
+
+Backup och export
+Backupfiler och exporterade listor skapas bara när du ber om det, och hamnar där du väljer att spara eller skicka dem.
+
+Radera dina uppgifter
+Radera all data i Gifters inställningar tar bort dina personer, presenter och historik från appen och från ditt iCloud. Om du raderar appen försvinner kopian på den enheten.
+
+Barn
+Gifter samlar inte medvetet in uppgifter från någon, inklusive barn.
+
+Ändringar
+Om policyn ändras publiceras den nya versionen på den här sidan med ett nytt datum.
+
+Kontakt
+Martin Stomberg. Frågor om integritet: studio@engsvik.com.
