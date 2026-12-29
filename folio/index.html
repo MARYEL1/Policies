@@ -20,6 +20,8 @@
   <link rel="apple-touch-icon" href="images/AppIcon.png">
   <link rel="stylesheet" href="style.css">
   <script defer src="folio.js"></script>
+<link rel="stylesheet" href="../assets/examples.css">
+<script defer src="../assets/examples.js"></script>
 </head>
 <body class="index">
 <a class="skip" href="#content">Skip to content</a>
@@ -48,6 +50,13 @@
     <figcaption id="answer" aria-live="polite">Rent and electricity are due soon. The lease and portal are pinned just below.</figcaption>
   </figure>
 </section>
+<div class="wrap xp-costs">
+<section class="xp xp-page" data-demo="folio" data-brand="folio" aria-label="Interactive example · Folio" hidden>
+
+ <h2 class="xp-title">What’s left to pay?</h2><p class="xp-hint">Tick off bills in this sample home. No money changes hands.</p><div class="xp-bills"><label class="xp-bill"><input type="checkbox" value="8450"><span class="xp-box"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Rent</b><small>30 Dec</small></span><strong>SEK 8,450</strong></label><label class="xp-bill"><input type="checkbox" value="1280"><span class="xp-box"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Electricity</b><small>3 Jan</small></span><strong>SEK 1,280</strong></label><label class="xp-bill"><input type="checkbox" value="349"><span class="xp-box"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Broadband</b><small>8 Jan</small></span><strong>SEK 349</strong></label></div><div class="xp-output" aria-live="polite"><div class="xp-answer"><span>Still due</span> <strong data-result>SEK 10,079</strong></div></div>
+
+</section>
+</div>
 <section class="start-here">
   <div class="wrap split">
     <div>
@@ -75,7 +84,7 @@
 </section>
 </main>
 <footer class="wrap">
-  <span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps</a></span>
+  <span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps at <span class="family-name">Engsvik</span></a></span>
   <nav aria-label="More about Folio"><a href="moving-checklist.html">Moving checklist</a><a href="upkeep-checklist.html">Upkeep plan</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 </footer>
 </body>

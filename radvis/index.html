@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Write calculations alongside your notes and see the result of each line. Split a trip, scale a recipe and mix currencies in Radvis.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Radvis – Notes Calculator for iPhone and iPad</title>
 <link rel="canonical" href="https://engsvik.com/radvis/">
@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="../assets/examples.css">
+<script defer src="../assets/examples.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -62,13 +64,35 @@
 <figure><img class="shot " src="images/en-muffins.png" width="1206" height="2622" loading="lazy" alt="A note in dark mode scales the ingredients from 12 to 18 muffins."></figure>
 <div><h2>A dozen muffins. Eighteen guests.</h2>
 <p>Type <code>Scale = 18 ÷ 12</code> and use that name in your recipe. Now <code>2 cups × scale in cups</code> gives you 3 cups of flour. Change the batch size once to update every ingredient.</p>
-<p>Start with a blank note, try a built-in template or save your own.</p></div>
+<p>Start with a blank note, try a built-in template or save your own.</p>
+<section class="xp xp-page" data-demo="muffins" data-brand="radvis" aria-label="Interactive example · Radvis" hidden>
+
+ <div class="xp-step" data-initial="18" data-min="6" data-max="36" data-step="6">
+  <span>Muffins</span>
+  <div role="group" aria-label="Muffins"><button type="button" aria-label="Decrease · Muffins" data-factor="-1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">18</output>
+  <button type="button" aria-label="Increase · Muffins" data-factor="1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Flour</span><b data-value>3 cups</b></div><div><span>Milk</span><b data-value>6 fl oz</b></div><div><span>Butter</span><b data-value>6 oz</b></div><div><span>Sugar</span><b data-value>9 oz</b></div><div><span>Baking powder</span><b data-value>3 tsp</b></div></div></div>
+
+</section>
+</div>
 </section>
 <section class="feature reverse">
 <figure><img class="shot " src="images/en-london.png" width="1206" height="2622" loading="lazy" alt="Radvis adds flights in dollars to a hotel, food and train fares in pounds."></figure>
 <div><h2>A hotel in pounds. A total in dollars.</h2>
 <p>Mix currencies across lines. Type <code>total</code> for your default currency or <code>total GBP</code> to see the result in pounds.</p>
-<p>Saved reference rates work offline. Tap the date, then choose Update Rates to download the latest rates from the European Central Bank.</p></div>
+<p>Saved reference rates work offline. Tap the date, then choose Update Rates to download the latest rates from the European Central Bank.</p>
+<section class="xp xp-page" data-demo="london" data-brand="radvis" aria-label="Interactive example · Radvis" hidden>
+
+ <div class="xp-step" data-initial="3" data-min="1" data-max="7" data-step="1">
+  <span>Nights</span>
+  <div role="group" aria-label="Nights"><button type="button" aria-label="Decrease · Nights" data-factor="-1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">3</output>
+  <button type="button" aria-label="Increase · Nights" data-factor="1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Hotel</span><b data-value>330 GBP</b></div></div><div class="xp-answer"><span>Trip for two</span> <strong data-result>$1,385.51</strong></div></div><p class="xp-hint">Only the hotel changes. The example uses the exchange rate shown in the screenshot.</p>
+
+</section>
+</div>
 </section>
 <section class="guide">
 <h2>Work on a note together.</h2>
@@ -77,7 +101,7 @@
 </section>
 </main>
 <footer class="wrap">
-<span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps</a></span>
+<span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps at <span class="family-name">Engsvik</span></a></span>
 <nav aria-label="Footer"><a href="index.html">Radvis</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
 </footer>
 </body>

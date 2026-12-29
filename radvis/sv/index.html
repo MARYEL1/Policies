@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Räkna direkt i dina anteckningar och se svaret för varje rad. Dela en resa, skala ett recept och blanda valutor i Radvis.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Radvis – anteckningar med miniräknare för iPhone och iPad</title>
 <link rel="canonical" href="https://engsvik.com/radvis/sv/">
@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/png" href="../images/icon.png">
 <link rel="apple-touch-icon" href="../images/icon.png">
+<link rel="stylesheet" href="../../assets/examples.css">
+<script defer src="../../assets/examples.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Hoppa till innehållet</a>
@@ -62,13 +64,35 @@
 <figure><img class="shot " src="../images/sv-muffins.png" width="1206" height="2622" loading="lazy" alt="En mörk anteckning som räknar om ingredienserna från 12 till 18 muffins."></figure>
 <div><h2>Tolv muffins i receptet. Arton gäster.</h2>
 <p>Skriv <code>Faktor = 18 ÷ 12</code> och använd namnet i receptet. Då ger <code>4 dl × faktor i dl</code> direkt 6 dl. Ändra antalet muffins en gång så följer resten med.</p>
-<p>Börja på ett tomt blad, prova en färdig mall eller spara en egen.</p></div>
+<p>Börja på ett tomt blad, prova en färdig mall eller spara en egen.</p>
+<section class="xp xp-page" data-demo="muffins" data-brand="radvis" aria-label="Interaktivt exempel · Radvis" hidden>
+
+ <div class="xp-step" data-initial="18" data-min="6" data-max="36" data-step="6">
+  <span>Muffins</span>
+  <div role="group" aria-label="Muffins"><button type="button" aria-label="Minska · Muffins" data-factor="-1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">18</output>
+  <button type="button" aria-label="Öka · Muffins" data-factor="1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Mjöl</span><b data-value>6 dl</b></div><div><span>Mjölk</span><b data-value>2,25 dl</b></div><div><span>Smör</span><b data-value>150 g</b></div><div><span>Socker</span><b data-value>3 dl</b></div><div><span>Bakpulver</span><b data-value>3 tsk</b></div></div></div>
+
+</section>
+</div>
 </section>
 <section class="feature reverse">
 <figure><img class="shot " src="../images/sv-london.png" width="1206" height="2622" loading="lazy" alt="Radvis räknar ihop flyg i kronor och hotell, mat och tåg i pund."></figure>
 <div><h2>Hotellet i pund. Summan i kronor.</h2>
 <p>Blanda valutor på olika rader. Skriv <code>total</code> för summan i din standardvaluta eller <code>total GBP</code> för att se den i pund.</p>
-<p>Sparade referenskurser fungerar även utan uppkoppling. Tryck på kursdatumet och välj Uppdatera kurser för att hämta nya kurser från Europeiska centralbanken.</p></div>
+<p>Sparade referenskurser fungerar även utan uppkoppling. Tryck på kursdatumet och välj Uppdatera kurser för att hämta nya kurser från Europeiska centralbanken.</p>
+<section class="xp xp-page" data-demo="london" data-brand="radvis" aria-label="Interaktivt exempel · Radvis" hidden>
+
+ <div class="xp-step" data-initial="3" data-min="1" data-max="7" data-step="1">
+  <span>Nätter</span>
+  <div role="group" aria-label="Nätter"><button type="button" aria-label="Minska · Nätter" data-factor="-1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">3</output>
+  <button type="button" aria-label="Öka · Nätter" data-factor="1"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Hotell</span><b data-value>330 GBP</b></div></div><div class="xp-answer"><span>Resa för två</span> <strong data-result>10 402,84 kr</strong></div></div><p class="xp-hint">Bara hotellet ändras. Exemplet använder kursen i skärmbilden.</p>
+
+</section>
+</div>
 </section>
 <section class="guide">
 <h2>Räkna tillsammans.</h2>
@@ -77,7 +101,7 @@
 </section>
 </main>
 <footer class="wrap">
-<span>© 2026 Martin Stomberg · <a class="all-apps" href="../../sv/">Alla appar</a></span>
+<span>© 2026 Martin Stomberg · <a class="all-apps" href="../../sv/">Alla appar på <span class="family-name">Engsvik</span></a></span>
 <nav aria-label="Sidfot"><a href="index.html">Radvis</a><a href="support.html">Support</a><a href="privacy.html">Integritetspolicy</a></nav>
 </footer>
 </body>

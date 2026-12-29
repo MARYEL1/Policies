@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#171719" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafbff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161c" media="(prefers-color-scheme: dark)">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Engsvik — Appar av Martin Stomberg</title>
   <meta name="description" content="Upptäck Asterism, Boxie, Folio, Gifter, Radvis, Smula och Tender. Sju appar av Martin Stomberg för iPhone, iPad och Mac.">
   <link rel="canonical" href="https://engsvik.com/sv/">
@@ -18,84 +18,146 @@
   <meta property="og:title" content="Engsvik — Appar av Martin Stomberg">
   <meta property="og:description" content="Upptäck Asterism, Boxie, Folio, Gifter, Radvis, Smula och Tender. Sju appar av Martin Stomberg för iPhone, iPad och Mac.">
   <meta property="og:url" content="https://engsvik.com/sv/">
-  <meta property="og:image" content="https://engsvik.com/assets/apps.png">
+  <meta property="og:image" content="https://engsvik.com/assets/share.png">
   <meta property="og:image:alt" content="Engsvik och de sju appikonerna">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="../assets/e.svg">
-  <link rel="apple-touch-icon" href="../assets/touch-e.png">
-  <link rel="stylesheet" href="../assets/apps.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/letter.svg">
+  <link rel="apple-touch-icon" href="../assets/touch-studio.png">
+  <link rel="stylesheet" href="../assets/directory.css">
+  <link rel="stylesheet" href="../assets/examples.css">
+  <script defer src="../assets/examples.js"></script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#apps">Gå till apparna</a>
   <header>
     <div>
       <h1>Engsvik</h1>
       <p>Appar av Martin Stomberg</p>
     </div>
-    <a class="utility language" href="../" lang="en" hreflang="en"><svg aria-hidden="true" class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5C6.5 8 6.5 16 12 21.5M12 2.5C17.5 8 17.5 16 12 21.5"/></svg>English</a>
+    <a class="utility language" href="../" lang="en" hreflang="en"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5C6.5 8 6.5 16 12 21.5M12 2.5C17.5 8 17.5 16 12 21.5"/></svg>English</a>
   </header>
-  <main id="apps" aria-label="Appar">
+  <main id="apps" class="directory" aria-label="Appar">
     <ul class="apps" role="list">
-      <li>
-        <a class="app" href="../asterism/sv/">
-          <span class="icon asterism"><img src="../asterism/images/mark.png" alt="" width="68" height="68"></span>
-          <strong>Asterism</strong>
-          <span class="description">Spara länkar, bilder och citat</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="asterism">
+        <div class="row">
+          <a class="app" href="../asterism/sv/">
+            <span class="icon asterism"><img src="../asterism/images/mark.png" alt="" width="68" height="68"></span>
+            <strong>Asterism<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Spara länkar, bilder och citat</span>
+          </a>
+          <button type="button" class="try" data-target="asterism" aria-controls="try-asterism" aria-expanded="false" aria-label="Prova Asterism" hidden>Prova</button>
+        </div>
+        <section id="try-asterism" class="xp xp-home" data-demo="asterism" data-brand="asterism" aria-label="Interaktivt exempel · Asterism" hidden>
+ <div class="xp-top"><span>Prova Asterism</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Vilken färg minns du?</h2><p class="xp-hint">Välj en färg för att hitta en sida i exempelbiblioteket.</p><div class="xp-options" role="group" aria-label="Filtrera efter färg"><button type="button" class="xp-choice" data-select="blue" aria-pressed="true"><i class="xp-swatch xp-blue" aria-hidden="true"></i>Blå</button><button type="button" class="xp-choice" data-select="green" aria-pressed="false"><i class="xp-swatch xp-green" aria-hidden="true"></i>Grön</button><button type="button" class="xp-choice" data-select="red" aria-pressed="false"><i class="xp-swatch xp-red" aria-hidden="true"></i>Röd</button></div><div class="xp-output" aria-live="polite" aria-atomic="true"><div data-view="blue"><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-tile"></span><span><b>Lissabon i vår</b><small>Reseguide</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-clay"></span><span><b>Saltglaserad keramik</b><small>Design</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div><div data-view="green" hidden><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-fern"></span><span><b>Trädgård på innergården</b><small>Inspiration</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-basil"></span><span><b>Färsk basilikapesto</b><small>Recept</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div><div data-view="red" hidden><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-tomato"></span><span><b>Ugnsrostade tomater</b><small>Recept</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-poster"></span><span><b>Stockholm i tryck</b><small>Affisch</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div></div>
+ <a class="xp-link" href="../asterism/sv/">Läs om Asterism <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../boxie/sv/">
-          <span class="icon boxie"><img src="../boxie/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Boxie</strong>
-          <span class="description">Hitta rätt bland dina lådor</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="boxie">
+        <div class="row">
+          <a class="app" href="../boxie/sv/">
+            <span class="icon boxie"><img src="../boxie/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Boxie<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Hitta saker i dina lådor</span>
+          </a>
+          <button type="button" class="try" data-target="boxie" aria-controls="try-boxie" aria-expanded="false" aria-label="Prova Boxie" hidden>Prova</button>
+        </div>
+        <section id="try-boxie" class="xp xp-home" data-demo="boxie" data-brand="boxie" aria-label="Interaktivt exempel · Boxie" hidden>
+ <div class="xp-top"><span>Prova Boxie</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Var packade jag den?</h2><p class="xp-hint">Sök i exempellådorna eller välj en sak.</p><label class="xp-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" value="Ljusslinga" aria-label="Sök i lådorna" placeholder="Sök efter termos" autocomplete="off" spellcheck="false" maxlength="60"></label><div class="xp-options" role="group" aria-label="Exempelsaker"><button type="button" class="xp-choice" data-select="Ljusslinga" aria-pressed="true">Ljusslinga</button><button type="button" class="xp-choice" data-select="Regnjacka" aria-pressed="false">Regnjacka</button><button type="button" class="xp-choice" data-select="Våffeljärn" aria-pressed="false">Våffeljärn</button></div><div class="xp-output" aria-live="polite" aria-atomic="true"><ul class="xp-matches" tabindex="0" aria-label="Sökresultat i lådorna"><li data-item="Ljusslinga"><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>12</span><span><b>Ljusslinga</b><small>Vinden · Julpynt</small></span></li><li data-item="Regnjacka" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>04</span><span><b>Regnjacka</b><small>Garderoben · Friluftskläder</small></span></li><li data-item="Våffeljärn" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>08</span><span><b>Våffeljärn</b><small>Källaren · Köksmaskiner</small></span></li><li data-item="Stearinljus" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>12</span><span><b>Stearinljus</b><small>Vinden · Julpynt</small></span></li><li data-item="Termos" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>04</span><span><b>Termos</b><small>Garderoben · Friluftskläder</small></span></li><li data-item="Mixer" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>08</span><span><b>Mixer</b><small>Källaren · Köksmaskiner</small></span></li></ul><p data-empty hidden>Ingen träff. Prova stearinljus eller mixer.</p></div>
+ <a class="xp-link" href="../boxie/sv/">Läs om Boxie <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../folio/sv/">
-          <span class="icon folio"><img src="../assets/folio.png" alt="" width="68" height="68"></span>
-          <strong>Folio</strong>
-          <span class="description">Samla hemmets dokument</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="folio">
+        <div class="row">
+          <a class="app" href="../folio/sv/">
+            <span class="icon folio"><img src="../assets/folio.png" alt="" width="68" height="68"></span>
+            <strong>Folio<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Samla hemmets dokument</span>
+          </a>
+          <button type="button" class="try" data-target="folio" aria-controls="try-folio" aria-expanded="false" aria-label="Prova Folio" hidden>Prova</button>
+        </div>
+        <section id="try-folio" class="xp xp-home" data-demo="folio" data-brand="folio" aria-label="Interaktivt exempel · Folio" hidden>
+ <div class="xp-top"><span>Prova Folio</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Vad är kvar att betala?</h2><p class="xp-hint">Bocka av räkningarna i exempelhemmet. Inga pengar dras.</p><div class="xp-bills"><label class="xp-bill"><input type="checkbox" value="8450"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Hyra</b><small>30 dec</small></span><strong>8 450 kr</strong></label><label class="xp-bill"><input type="checkbox" value="1280"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>El</b><small>3 jan</small></span><strong>1 280 kr</strong></label><label class="xp-bill"><input type="checkbox" value="349"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Bredband</b><small>8 jan</small></span><strong>349 kr</strong></label></div><div class="xp-output" aria-live="polite"><div class="xp-answer"><span>Kvar att betala</span> <strong data-result>10 079 kr</strong></div></div>
+ <a class="xp-link" href="../folio/sv/">Läs om Folio <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../gifter/sv/">
-          <span class="icon gifter"><img src="../gifter/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Gifter</strong>
-          <span class="description">Planera presenter och födelsedagar</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="gifter">
+        <div class="row">
+          <a class="app" href="../gifter/sv/">
+            <span class="icon gifter"><img src="../gifter/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Gifter<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Håll koll på presentidéer</span>
+          </a>
+          <button type="button" class="try" data-target="gifter" aria-controls="try-gifter" aria-expanded="false" aria-label="Prova Gifter" hidden>Prova</button>
+        </div>
+        <section id="try-gifter" class="xp xp-home" data-demo="gifter" data-brand="gifter" aria-label="Interaktivt exempel · Gifter" hidden>
+ <div class="xp-top"><span>Prova Gifter</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Vad gav jag förra året?</h2><p class="xp-hint">Välj en person och bocka av årets present.</p><div class="xp-options" role="group" aria-label="Person"><button type="button" class="xp-choice" data-select="0" aria-pressed="true">Pappa</button><button type="button" class="xp-choice" data-select="1" aria-pressed="false">Nora</button><button type="button" class="xp-choice" data-select="2" aria-pressed="false">Alex</button></div><div class="xp-output" aria-live="polite"><div data-view="0"><div class="xp-gift"><span>Förra året</span><b>Gjutjärnspanna</b></div><div class="xp-gift"><span>Årets idé</span><b>Pastakurs</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Inköpt</span></label></div><div data-view="1" hidden><div class="xp-gift"><span>Förra året</span><b>Skissblock</b></div><div class="xp-gift"><span>Årets idé</span><b>Akvarellfärger</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Inköpt</span></label></div><div data-view="2" hidden><div class="xp-gift"><span>Förra året</span><b>Vandringskarta</b></div><div class="xp-gift"><span>Årets idé</span><b>Stormkök</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Inköpt</span></label></div></div><p class="xp-tally" role="status">0 av 3 presenter köpta</p>
+ <a class="xp-link" href="../gifter/sv/">Läs om Gifter <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../radvis/sv/">
-          <span class="icon radvis"><img src="../radvis/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Radvis</strong>
-          <span class="description">Räkna direkt i dina anteckningar</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="radvis">
+        <div class="row">
+          <a class="app" href="../radvis/sv/">
+            <span class="icon radvis"><img src="../radvis/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Radvis<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Räkna i dina anteckningar</span>
+          </a>
+          <button type="button" class="try" data-target="radvis" aria-controls="try-radvis" aria-expanded="false" aria-label="Prova Radvis" hidden>Prova</button>
+        </div>
+        <section id="try-radvis" class="xp xp-home" data-demo="radvis" data-brand="radvis" aria-label="Interaktivt exempel · Radvis" hidden>
+ <div class="xp-top"><span>Prova Radvis</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Helg i Visby</h2><p class="xp-hint">Fyra vänner, två nätter. Hur många cyklar hyr ni?</p><div class="xp-step" data-initial="4" data-min="0" data-max="4" data-step="1">
+  <span>Cyklar</span>
+  <div role="group" aria-label="Cyklar"><button type="button" aria-label="Minska · Cyklar" data-factor="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">4</output>
+  <button type="button" aria-label="Öka · Cyklar" data-factor="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Färja, stuga och mat</span><b data-value>5 536 kr</b></div><div><span>Cykelhyra</span><b data-value>480 kr</b></div><div><span>Summa</span><b data-value>6 016 kr</b></div></div><div class="xp-answer"><span>Per person</span> <strong data-result>1 504 kr</strong></div></div>
+ <a class="xp-link" href="../radvis/sv/">Läs om Radvis <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../smula/sv/">
-          <span class="icon smula"><img src="../assets/smula.png" alt="" width="68" height="68"></span>
-          <strong>Smula</strong>
-          <span class="description">Spara dina restaurangtips</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="smula">
+        <div class="row">
+          <a class="app" href="../smula/sv/">
+            <span class="icon smula"><img src="../assets/smula.png" alt="" width="68" height="68"></span>
+            <strong>Smula<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Spara dina restaurangtips</span>
+          </a>
+          <button type="button" class="try" data-target="smula" aria-controls="try-smula" aria-expanded="false" aria-label="Prova Smula" hidden>Prova</button>
+        </div>
+        <section id="try-smula" class="xp xp-home" data-demo="smula" data-brand="smula" aria-label="Interaktivt exempel · Smula" hidden>
+ <div class="xp-top"><span>Prova Smula</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Var äter vi i kväll?</h2><p class="xp-hint">Prova ett nytt ställe eller välj en favoriträtt.</p><div class="xp-output xp-dinner" aria-live="polite"><div class="xp-pick"><span>A</span><div><div data-view="0"><b>Le Petit Coq</b><small>Franskt · Vill testa</small></div><div data-view="1" hidden><b>Gröna Gaffeln</b><small>Vegetariskt · Vill testa</small></div><div data-view="2" hidden><b>Seoul Garden</b><small>Koreanskt · Vill testa</small></div></div></div><div class="xp-pick"><span>B</span><div><b>Tonkotsu ramen</b><small>Sakura Ramen Bar · Beställ igen</small></div></div></div><button type="button" class="xp-swap" data-swap><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.5c5.5 0 7 12 13 12H21m-3 3 3-3-3-3M3 18h2.5c2.4 0 4-2.5 5.3-4.9M14 9c1.2-1.6 2.5-3 4.5-3H21m-3 3 3-3-3-3"/></svg>Byt första förslaget</button>
+ <a class="xp-link" href="../smula/sv/">Läs om Smula <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="../tender/sv/">
-          <span class="icon tender"><img src="../tender/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Tender</strong>
-          <span class="description">Blanda drinkar med det du har</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="tender">
+        <div class="row">
+          <a class="app" href="../tender/sv/">
+            <span class="icon tender"><img src="../tender/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Tender<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Utforska drinkrecept</span>
+          </a>
+          <button type="button" class="try" data-target="tender" aria-controls="try-tender" aria-expanded="false" aria-label="Prova Tender" hidden>Prova</button>
+        </div>
+        <section id="try-tender" class="xp xp-home" data-demo="tender" data-brand="tender" aria-label="Interaktivt exempel · Tender" hidden>
+ <div class="xp-top"><span>Prova Tender</span><button type="button" class="xp-reset" data-reset aria-label="Återställ exempel" title="Återställ exempel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Clover Club</h2><p class="xp-hint">Ändra antalet glas så följer alla mått med.</p><div class="xp-step" data-initial="2" data-min="1" data-max="8" data-step="1">
+  <span>Glas</span>
+  <div role="group" aria-label="Glas"><button type="button" aria-label="Minska · Glas" data-factor="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">2</output>
+  <button type="button" aria-label="Öka · Glas" data-factor="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Gin</span><b data-value>10 cl</b></div><div><span>Citronsaft</span><b data-value>6 cl</b></div><div><span>Hallonsockerlag</span><b data-value>4 cl</b></div><div><span>Äggvitor</span><b data-value>2</b></div></div></div>
+ <a class="xp-link" href="../tender/sv/">Läs om Tender <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
     </ul>
+    <div class="preview-slot" hidden></div>
   </main>
   <footer>
-    <a class="utility" href="mailto:studio@engsvik.com"><svg aria-hidden="true" class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.8" width="19" height="14.4" rx="3"/><path d="m3.3 6.4 7.6 6a1.8 1.8 0 0 0 2.2 0l7.6-6"/></svg>studio@engsvik.com</a>
+    <a class="utility" href="mailto:studio@engsvik.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.8" width="19" height="14.4" rx="3"/><path d="m3.3 6.4 7.6 6a1.8 1.8 0 0 0 2.2 0l7.6-6"/></svg>studio@engsvik.com</a>
     <p>© 2026 Martin Stomberg</p>
   </footer>
 </body>

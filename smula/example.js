@@ -37,3 +37,19 @@ byId('swap').addEventListener('click',swap);
 byId('clip').addEventListener('click',copyText);
 byId('swap').hidden=false;
 byId('clip').hidden=false;
+
+// An example dish. This choice lasts only while this page is open.
+const memory = document.querySelector('.remember');
+if (memory) {
+    const button = memory.querySelector('button');
+    const status = memory.querySelector('[role=status]');
+    button.addEventListener('click', () => {
+        const picked = button.getAttribute('aria-pressed') !== 'true';
+        button.setAttribute('aria-pressed', String(picked));
+        status.textContent = picked ? status.dataset.marked : status.dataset.plain;
+        status.classList.remove('flip');
+        void status.offsetWidth;
+        status.classList.add('flip');
+    });
+    memory.hidden = false;
+}

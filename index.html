@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#171719" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafbff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161c" media="(prefers-color-scheme: dark)">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Engsvik — Apps by Martin Stomberg</title>
   <meta name="description" content="Explore Asterism, Boxie, Folio, Gifter, Radvis, Smula and Tender. Seven apps by Martin Stomberg for iPhone, iPad and Mac.">
   <link rel="canonical" href="https://engsvik.com/">
@@ -18,84 +18,146 @@
   <meta property="og:title" content="Engsvik — Apps by Martin Stomberg">
   <meta property="og:description" content="Explore Asterism, Boxie, Folio, Gifter, Radvis, Smula and Tender. Seven apps by Martin Stomberg for iPhone, iPad and Mac.">
   <meta property="og:url" content="https://engsvik.com/">
-  <meta property="og:image" content="https://engsvik.com/assets/apps.png">
+  <meta property="og:image" content="https://engsvik.com/assets/share.png">
   <meta property="og:image:alt" content="Engsvik and the seven app icons">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/e.svg">
-  <link rel="apple-touch-icon" href="assets/touch-e.png">
-  <link rel="stylesheet" href="assets/apps.css">
+  <link rel="icon" type="image/svg+xml" href="assets/letter.svg">
+  <link rel="apple-touch-icon" href="assets/touch-studio.png">
+  <link rel="stylesheet" href="assets/directory.css">
+  <link rel="stylesheet" href="assets/examples.css">
+  <script defer src="assets/examples.js"></script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#apps">Skip to apps</a>
   <header>
     <div>
       <h1>Engsvik</h1>
       <p>Apps by Martin Stomberg</p>
     </div>
-    <a class="utility language" href="sv/" lang="sv" hreflang="sv"><svg aria-hidden="true" class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5C6.5 8 6.5 16 12 21.5M12 2.5C17.5 8 17.5 16 12 21.5"/></svg>Svenska</a>
+    <a class="utility language" href="sv/" lang="sv" hreflang="sv"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5C6.5 8 6.5 16 12 21.5M12 2.5C17.5 8 17.5 16 12 21.5"/></svg>Svenska</a>
   </header>
-  <main id="apps" aria-label="Apps">
+  <main id="apps" class="directory" aria-label="Apps">
     <ul class="apps" role="list">
-      <li>
-        <a class="app" href="asterism/">
-          <span class="icon asterism"><img src="asterism/images/mark.png" alt="" width="68" height="68"></span>
-          <strong>Asterism</strong>
-          <span class="description">Save links, images and quotes</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="asterism">
+        <div class="row">
+          <a class="app" href="asterism/">
+            <span class="icon asterism"><img src="asterism/images/mark.png" alt="" width="68" height="68"></span>
+            <strong>Asterism<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Save links, images and quotes</span>
+          </a>
+          <button type="button" class="try" data-target="asterism" aria-controls="try-asterism" aria-expanded="false" aria-label="Try Asterism" hidden>Try</button>
+        </div>
+        <section id="try-asterism" class="xp xp-home" data-demo="asterism" data-brand="asterism" aria-label="Interactive example · Asterism" hidden>
+ <div class="xp-top"><span>Try Asterism</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Which color do you remember?</h2><p class="xp-hint">Pick a color to find a page in the sample library.</p><div class="xp-options" role="group" aria-label="Filter by color"><button type="button" class="xp-choice" data-select="blue" aria-pressed="true"><i class="xp-swatch xp-blue" aria-hidden="true"></i>Blue</button><button type="button" class="xp-choice" data-select="green" aria-pressed="false"><i class="xp-swatch xp-green" aria-hidden="true"></i>Green</button><button type="button" class="xp-choice" data-select="red" aria-pressed="false"><i class="xp-swatch xp-red" aria-hidden="true"></i>Red</button></div><div class="xp-output" aria-live="polite" aria-atomic="true"><div data-view="blue"><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-tile"></span><span><b>Lisbon in spring</b><small>Travel guide</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-clay"></span><span><b>Salt-glazed ceramics</b><small>Design</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div><div data-view="green" hidden><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-fern"></span><span><b>A courtyard garden</b><small>Inspiration</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-basil"></span><span><b>Fresh basil pesto</b><small>Recipe</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div><div data-view="red" hidden><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-tomato"></span><span><b>Roasted tomatoes</b><small>Recipe</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div><div class="xp-save"><span aria-hidden="true" class="xp-sample xp-poster"></span><span><b>Stockholm in print</b><small>Poster</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg></div></div></div>
+ <a class="xp-link" href="asterism/">Explore Asterism <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="boxie/">
-          <span class="icon boxie"><img src="boxie/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Boxie</strong>
-          <span class="description">Find what’s in each box</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="boxie">
+        <div class="row">
+          <a class="app" href="boxie/">
+            <span class="icon boxie"><img src="boxie/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Boxie<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Find what’s in each box</span>
+          </a>
+          <button type="button" class="try" data-target="boxie" aria-controls="try-boxie" aria-expanded="false" aria-label="Try Boxie" hidden>Try</button>
+        </div>
+        <section id="try-boxie" class="xp xp-home" data-demo="boxie" data-brand="boxie" aria-label="Interactive example · Boxie" hidden>
+ <div class="xp-top"><span>Try Boxie</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Where did I pack it?</h2><p class="xp-hint">Search the sample boxes or choose an item.</p><label class="xp-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" value="Fairy lights" aria-label="Search boxes" placeholder="Try thermos" autocomplete="off" spellcheck="false" maxlength="60"></label><div class="xp-options" role="group" aria-label="Example items"><button type="button" class="xp-choice" data-select="Fairy lights" aria-pressed="true">Fairy lights</button><button type="button" class="xp-choice" data-select="Rain jacket" aria-pressed="false">Rain jacket</button><button type="button" class="xp-choice" data-select="Waffle iron" aria-pressed="false">Waffle iron</button></div><div class="xp-output" aria-live="polite" aria-atomic="true"><ul class="xp-matches" tabindex="0" aria-label="Box search results"><li data-item="Fairy lights"><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>12</span><span><b>Fairy lights</b><small>Attic · Holiday decorations</small></span></li><li data-item="Rain jacket" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>04</span><span><b>Rain jacket</b><small>Closet · Hiking gear</small></span></li><li data-item="Waffle iron" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>08</span><span><b>Waffle iron</b><small>Basement · Kitchen appliances</small></span></li><li data-item="Candles" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>12</span><span><b>Candles</b><small>Attic · Holiday decorations</small></span></li><li data-item="Thermos" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>04</span><span><b>Thermos</b><small>Closet · Hiking gear</small></span></li><li data-item="Blender" hidden><span class="xp-crate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7.5 12 13l10-5.5L12 2ZM2 7.5v10L12 23l10-5.5v-10M12 13v10M7 5l10 5"/></svg>08</span><span><b>Blender</b><small>Basement · Kitchen appliances</small></span></li></ul><p data-empty hidden>No match. Try candles or blender.</p></div>
+ <a class="xp-link" href="boxie/">Explore Boxie <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="folio/">
-          <span class="icon folio"><img src="assets/folio.png" alt="" width="68" height="68"></span>
-          <strong>Folio</strong>
-          <span class="description">Keep home documents together</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="folio">
+        <div class="row">
+          <a class="app" href="folio/">
+            <span class="icon folio"><img src="assets/folio.png" alt="" width="68" height="68"></span>
+            <strong>Folio<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Organize home records</span>
+          </a>
+          <button type="button" class="try" data-target="folio" aria-controls="try-folio" aria-expanded="false" aria-label="Try Folio" hidden>Try</button>
+        </div>
+        <section id="try-folio" class="xp xp-home" data-demo="folio" data-brand="folio" aria-label="Interactive example · Folio" hidden>
+ <div class="xp-top"><span>Try Folio</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">What’s left to pay?</h2><p class="xp-hint">Tick off bills in this sample home. No money changes hands.</p><div class="xp-bills"><label class="xp-bill"><input type="checkbox" value="8450"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Rent</b><small>30 Dec</small></span><strong>SEK 8,450</strong></label><label class="xp-bill"><input type="checkbox" value="1280"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Electricity</b><small>3 Jan</small></span><strong>SEK 1,280</strong></label><label class="xp-bill"><input type="checkbox" value="349"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><b>Broadband</b><small>8 Jan</small></span><strong>SEK 349</strong></label></div><div class="xp-output" aria-live="polite"><div class="xp-answer"><span>Still due</span> <strong data-result>SEK 10,079</strong></div></div>
+ <a class="xp-link" href="folio/">Explore Folio <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="gifter/">
-          <span class="icon gifter"><img src="gifter/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Gifter</strong>
-          <span class="description">Plan gifts and birthdays</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="gifter">
+        <div class="row">
+          <a class="app" href="gifter/">
+            <span class="icon gifter"><img src="gifter/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Gifter<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Plan gifts and birthdays</span>
+          </a>
+          <button type="button" class="try" data-target="gifter" aria-controls="try-gifter" aria-expanded="false" aria-label="Try Gifter" hidden>Try</button>
+        </div>
+        <section id="try-gifter" class="xp xp-home" data-demo="gifter" data-brand="gifter" aria-label="Interactive example · Gifter" hidden>
+ <div class="xp-top"><span>Try Gifter</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">What did I give last year?</h2><p class="xp-hint">Choose a person and check off this year’s gift.</p><div class="xp-options" role="group" aria-label="Person"><button type="button" class="xp-choice" data-select="0" aria-pressed="true">Dad</button><button type="button" class="xp-choice" data-select="1" aria-pressed="false">Nora</button><button type="button" class="xp-choice" data-select="2" aria-pressed="false">Alex</button></div><div class="xp-output" aria-live="polite"><div data-view="0"><div class="xp-gift"><span>Last year</span><b>A cast iron pan</b></div><div class="xp-gift"><span>This year’s idea</span><b>A pasta class</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Bought</span></label></div><div data-view="1" hidden><div class="xp-gift"><span>Last year</span><b>A sketchbook</b></div><div class="xp-gift"><span>This year’s idea</span><b>Watercolors</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Bought</span></label></div><div data-view="2" hidden><div class="xp-gift"><span>Last year</span><b>A hiking map</b></div><div class="xp-gift"><span>This year’s idea</span><b>A camping stove</b></div><label class="xp-bought"><input type="checkbox"><span class="xp-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span>Bought</span></label></div></div><p class="xp-tally" role="status">0 of 3 gifts bought</p>
+ <a class="xp-link" href="gifter/">Explore Gifter <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="radvis/">
-          <span class="icon radvis"><img src="radvis/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Radvis</strong>
-          <span class="description">Calculate as you write</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="radvis">
+        <div class="row">
+          <a class="app" href="radvis/">
+            <span class="icon radvis"><img src="radvis/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Radvis<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Calculate as you write</span>
+          </a>
+          <button type="button" class="try" data-target="radvis" aria-controls="try-radvis" aria-expanded="false" aria-label="Try Radvis" hidden>Try</button>
+        </div>
+        <section id="try-radvis" class="xp xp-home" data-demo="radvis" data-brand="radvis" aria-label="Interactive example · Radvis" hidden>
+ <div class="xp-top"><span>Try Radvis</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Island weekend</h2><p class="xp-hint">Four friends, two nights. How many bikes do you need?</p><div class="xp-step" data-initial="4" data-min="0" data-max="4" data-step="1">
+  <span>Bikes</span>
+  <div role="group" aria-label="Bikes"><button type="button" aria-label="Decrease · Bikes" data-factor="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">4</output>
+  <button type="button" aria-label="Increase · Bikes" data-factor="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Ferry, cabin and food</span><b data-value>$540</b></div><div><span>Bike rental</span><b data-value>$48</b></div><div><span>Total</span><b data-value>$588</b></div></div><div class="xp-answer"><span>Per person</span> <strong data-result>$147</strong></div></div>
+ <a class="xp-link" href="radvis/">Explore Radvis <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="smula/">
-          <span class="icon smula"><img src="assets/smula.png" alt="" width="68" height="68"></span>
-          <strong>Smula</strong>
-          <span class="description">Remember places to eat</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="smula">
+        <div class="row">
+          <a class="app" href="smula/">
+            <span class="icon smula"><img src="assets/smula.png" alt="" width="68" height="68"></span>
+            <strong>Smula<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Remember places to eat</span>
+          </a>
+          <button type="button" class="try" data-target="smula" aria-controls="try-smula" aria-expanded="false" aria-label="Try Smula" hidden>Try</button>
+        </div>
+        <section id="try-smula" class="xp xp-home" data-demo="smula" data-brand="smula" aria-label="Interactive example · Smula" hidden>
+ <div class="xp-top"><span>Try Smula</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Where to tonight?</h2><p class="xp-hint">Try a new place or order a favorite again.</p><div class="xp-output xp-dinner" aria-live="polite"><div class="xp-pick"><span>A</span><div><div data-view="0"><b>Le Petit Coq</b><small>French · To try</small></div><div data-view="1" hidden><b>Gröna Gaffeln</b><small>Vegetarian · To try</small></div><div data-view="2" hidden><b>Seoul Garden</b><small>Korean · To try</small></div></div></div><div class="xp-pick"><span>B</span><div><b>Tonkotsu ramen</b><small>Sakura Ramen Bar · Order again</small></div></div></div><button type="button" class="xp-swap" data-swap><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.5c5.5 0 7 12 13 12H21m-3 3 3-3-3-3M3 18h2.5c2.4 0 4-2.5 5.3-4.9M14 9c1.2-1.6 2.5-3 4.5-3H21m-3 3 3-3-3-3"/></svg>Swap the first suggestion</button>
+ <a class="xp-link" href="smula/">Explore Smula <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
-      <li>
-        <a class="app" href="tender/">
-          <span class="icon tender"><img src="tender/images/icon.png" alt="" width="68" height="68"></span>
-          <strong>Tender</strong>
-          <span class="description">Mix drinks with what you have</span>
-          <svg aria-hidden="true" class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
-        </a>
+      <li class="listing" data-brand="tender">
+        <div class="row">
+          <a class="app" href="tender/">
+            <span class="icon tender"><img src="tender/images/icon.png" alt="" width="68" height="68"></span>
+            <strong>Tender<svg class="app-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></strong>
+            <span class="description">Explore cocktail recipes</span>
+          </a>
+          <button type="button" class="try" data-target="tender" aria-controls="try-tender" aria-expanded="false" aria-label="Try Tender" hidden>Try</button>
+        </div>
+        <section id="try-tender" class="xp xp-home" data-demo="tender" data-brand="tender" aria-label="Interactive example · Tender" hidden>
+ <div class="xp-top"><span>Try Tender</span><button type="button" class="xp-reset" data-reset aria-label="Reset example" title="Reset example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.7 7M4 5v5h5"/></svg></button></div>
+ <h2 class="xp-title">Clover Club</h2><p class="xp-hint">Change the number of drinks to scale the recipe.</p><div class="xp-step" data-initial="2" data-min="1" data-max="8" data-step="1">
+  <span>Drinks</span>
+  <div role="group" aria-label="Drinks"><button type="button" aria-label="Decrease · Drinks" data-factor="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <output class="xp-number">2</output>
+  <button type="button" aria-label="Increase · Drinks" data-factor="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div>
+</div><div class="xp-output" aria-live="polite"><div class="xp-values"><div><span>Gin</span><b data-value>10 cl</b></div><div><span>Lemon juice</span><b data-value>6 cl</b></div><div><span>Raspberry syrup</span><b data-value>4 cl</b></div><div><span>Egg whites</span><b data-value>2</b></div></div></div>
+ <a class="xp-link" href="tender/">Explore Tender <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</section>
       </li>
     </ul>
+    <div class="preview-slot" hidden></div>
   </main>
   <footer>
-    <a class="utility" href="mailto:studio@engsvik.com"><svg aria-hidden="true" class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.8" width="19" height="14.4" rx="3"/><path d="m3.3 6.4 7.6 6a1.8 1.8 0 0 0 2.2 0l7.6-6"/></svg>studio@engsvik.com</a>
+    <a class="utility" href="mailto:studio@engsvik.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.8" width="19" height="14.4" rx="3"/><path d="m3.3 6.4 7.6 6a1.8 1.8 0 0 0 2.2 0l7.6-6"/></svg>studio@engsvik.com</a>
     <p>© 2026 Martin Stomberg</p>
   </footer>
 </body>
