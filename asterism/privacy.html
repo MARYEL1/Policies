@@ -1,53 +1,87 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><link rel="icon" href="images/mark.png"><title>Asterism Privacy Policy</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Asterism</title>
+<meta name="description" content="Learn how Asterism handles your library, iCloud sync, links, external AI and deletion.">
 <link rel="canonical" href="https://engsvik.com/asterism/privacy.html">
+<link rel="alternate" hreflang="en" href="https://engsvik.com/asterism/privacy.html">
+<link rel="alternate" hreflang="sv" href="https://engsvik.com/asterism/sv/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://engsvik.com/asterism/privacy.html">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/mark.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Asterism Privacy Policy">
+<meta property="og:title" content="Privacy in Asterism">
+<meta property="og:description" content="Learn how Asterism handles your library, iCloud sync, links, external AI and deletion.">
 <meta property="og:url" content="https://engsvik.com/asterism/privacy.html">
 <meta property="og:image" content="https://engsvik.com/asterism/images/mark.png">
-</head><body>
-<header class="top wrap"><a class="brand" href="./"><img class="mark-light" src="images/mark.png" alt=""><img class="mark-dark" src="images/mark-dark.png" alt="">Asterism</a><nav><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header>
+<style>
+.doc details{margin:1.75rem 0 2.5rem;padding-block:0.35rem;border-block:1px solid var(--line)}
+.doc summary{padding-block:0.7rem;color:var(--accent);cursor:pointer;font-weight:600}
+.doc li+li{margin-top:0.6em}
+.doc h2{scroll-margin-top:1em}
+.doc a{text-underline-offset:0.16em}
+</style>
+</head>
+<body>
+<header class="top wrap">
+<a class="brand" href="./"><img class="mark-light" src="images/mark.png" alt=""><img class="mark-dark" src="images/mark-dark.png" alt="">Asterism</a>
+<nav><a href="./">Home</a><a href="support.html" hreflang="en">Support</a><a href="privacy.html" aria-current="page">Privacy</a><a href="sv/privacy.html" hreflang="sv" lang="sv">Svenska</a></nav>
+</header>
 <main class="wrap doc">
-<h1>Privacy Policy</h1>
-<p class="meta">Effective November 19, 2026</p>
-<p class="lede">Asterism does not collect any data about you. There is no account, no analytics, no advertising and no tracking. The developer has no server that receives your library.</p>
-
-<h2>Where your library is stored</h2>
-<p>What you save lives on your device. If iCloud is on, Asterism syncs it between your devices through your private iCloud account, run by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The developer cannot see or access it.</p>
-
-<h2>Organizing on your device</h2>
-<p>By default, titles, tags and descriptions are suggested on your device with Apple Intelligence. Nothing leaves the device for this.</p>
-
-<h2>Connections you choose</h2>
-<p>Some features send data to other services, only when you use them:</p>
+<h1>Privacy in Asterism</h1>
+<p class="meta">Effective 29 December 2026 for version 1.0 and the 1.3.1 update.</p>
+<p class="lede">You can use Asterism without an account in the app. Your library is stored on your device and can sync through your private iCloud account. The developer has no server that receives your library. Asterism has no ads or advertising tracking. Saving a link can contact the website. In 1.3.1 you approve each external AI analysis separately.</p>
+<details><summary>Jump to a section</summary><ul><li><a href="#library">When you save something</a></li><li><a href="#device">What appears on your device</a></li><li><a href="#services">When the app contacts other services</a></li><li><a href="#ai">If you choose external AI</a></li><li><a href="#controls">Reminders, sharing and deletion</a></li><li><a href="#analytics">Analytics from Apple</a></li><li><a href="#contact">Contact and your rights</a></li></ul></details>
+<h2 id="library">When you save something</h2>
+<p>Your library can include links, page text, quotes, thoughts, pictures, files, tags, connections, sources and dates. Pictures can contain information about the photographer, camera and location.</p>
 <ul>
-<li><strong>The page you save.</strong> When you save a link, Asterism loads that page to read its title, picture and text, as a browser would.</li>
-<li><strong>Public lookups.</strong> To add details such as a cover or a release year, Asterism may look up the link, title or search term with public services such as Open Library, Apple's iTunes Search, Apple Maps, YouTube, Spotify and TikTok.</li>
-<li><strong>Services you connect with your own key.</strong> If you add a key or sign in for TMDB, Discogs, IGDB (Twitch), Readwise, Raindrop, Are.na or Pinterest, Asterism talks to that service directly to look up details or import your saved items.</li>
-<li><strong>Cloud AI providers (OpenAI and Claude by Anthropic).</strong> Off by default. Only if you connect your own OpenAI or Claude account or API key and choose it under Settings → Organizing, Asterism sends the following to that provider for each item it organizes:
+<li>The share sheet and Safari extension can put material in a local queue until the app imports it. The Safari extension can read the current page and selected text when you use its button. When you choose to save from the clipboard, the app reads the copied content.</li>
+<li>You can choose files and pictures. With access to Photos, you can also import screenshots for a selected period or let the app fetch new pictures from the Asterism album. Pictures may download from iCloud Photos. You decide separately whether to remove imported screenshots from Photos.</li>
+<li>When iCloud is available to Asterism, your library can sync through your private iCloud account. Reading positions and settings for models and locked Spaces can also sync. <a href="https://support.apple.com/en-us/118225">Manage iCloud for your apps</a>. The developer cannot open your private library. <a href="https://www.apple.com/legal/privacy/data/en/apple-account/">Apple explains how iCloud handles your data</a>.</li>
+</ul>
+<h2 id="device">What appears on your device</h2>
+<p>In 1.3.1 Asterism reads text in pictures, builds search indexes and suggests connections on your device. Automatic AI analysis uses Apple Intelligence when the on-device model is available. Asterism requires iOS 26, iPadOS 26 or macOS 26 or later to use that model. On iOS 18 and iPadOS 18, AI analysis requires an external provider. You can save, link and search without AI.</p>
+<p><strong>Show again</strong> lets you choose when one or two items reappear in Everything on this device. You can also pin an item or a pair there. Asterism stores the item IDs and the times you choose locally. Show again sends no notification. Older versions may have stored IDs of suggestions you dismissed. This version does not use them to choose items for you.</p>
+<p>Spotlight is on by default and can display titles, excerpts and links. You can turn off Show in Spotlight under Organizing in Settings. The app prepares local copies of pictures, quotes and other details for widgets. Anyone who can see your screen may see that content if you add a widget.</p>
+<p>When updating Spotlight and widgets, the app filters out items in hidden Spaces and Trash. Older previews may take time to disappear. Hiding or locking a Space controls visibility. Sync and retrieval of source material can still occur. When you unlock a Space, the system tells Asterism whether authentication succeeded. Asterism never receives your passcode or biometric data.</p>
+<h2 id="services">When the app contacts other services</h2>
+<p>Organizing can happen automatically, including in the background. A service receiving a request may see your IP address and information in the request. For example, a web address can contain a personal access code.</p>
 <ul>
-<li>for an image: a small copy of it (at most 640 pixels on the long side, JPEG) and any text read from the image (at most 600 characters);</li>
-<li>for a link or text: the title and the beginning of the text (at most 4,000 characters);</li>
-<li>up to 40 of the tag names already in your library, so that new tags match your existing ones;</li>
-<li>if you wrote one, the short instruction you gave under "Refresh details";</li>
-<li>a fixed instruction that tells the model what to return.</li>
+<li><strong>Websites and social media.</strong> The app may contact the website and its content servers to retrieve text, pictures or video. This includes services such as Instagram, TikTok and YouTube. A saved link about a book or place may also be read as a web page regardless of your settings for the additional lookups below. A page can run scripts and load additional resources. <strong>Capture source text</strong> lets you open a temporary in-app browser, sign in and follow links. Sites receive what you submit there. Material you choose to save can remain in your library after the browser closes.</li>
+<li><strong>Code projects.</strong> Asterism can recognise many projects from their addresses and display details you shared. The app’s automatic page reader skips github.com, gitlab.com, codeberg.org and bitbucket.org and their subdomains. Opening the link may contact the website. Other domains, such as a self-hosted Git server or product page, may be fetched automatically.</li>
+<li><strong>Books.</strong> Open Library lookups are off by default. In Settings, find <strong>Open Library</strong> under <strong>Adds details</strong> to turn lookups on or off for this device. When enabled, the app may send a book ID, ISBN or title and author from Everything to Open Library to retrieve details such as a cover and description.</li>
+<li><strong>Media and apps.</strong> The app may look up a link, title or ID with Apple, Spotify or IMDb. If you connect TMDB for films, Discogs for music or IGDB via Twitch for games, those services may also receive information for lookups. If you look up lyrics on Genius, the search includes the artist and the item’s current title. This can include a title you wrote.</li>
+<li><strong>Places.</strong> <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> may receive a title, place name, address or search area based on coordinates. Automatic lookups are off on a new installation. Previously saved choices on this device can still apply. In <strong>Settings → Organizing</strong> you control lookups for places in Everything and separately whether to include places mentioned in new and older posts.</li>
+<li><strong>Maps and street views.</strong> You can ask the app to find places in a post. When you confirm, Apple Maps receives place names and areas. If you choose to display a map or street view, Apple may receive the saved coordinates. This also applies when automatic lookups are off. Asking for directions sends the title and coordinates to Maps. Opening the location of a photo uses the coordinates saved in the picture.</li>
+<li><strong>Imports.</strong> You can import from Pinterest, Are.na, Raindrop and Readwise. If you enable recurring imports, the app checks for new material periodically. Selected sources, import status and previously imported IDs stay on the device to avoid duplicates even after you turn off recurring imports. You control each source separately in Settings. Checks can run in the background. Readwise may receive the time of the previous check with a one-hour overlap. To stop imports from public Are.na channels, turn off recurring imports or remove the channels. Removing a key alone may leave public imports active.</li>
 </ul>
-Asterism does not send the link address, file names, your whole library, or your name or other contact details. Pictures are always sent while a cloud provider is selected. Turn off "Also read text and links" in Settings to send only pictures. Requests to OpenAI ask it not to store them. If a provider is not connected, or you choose "On this device", none of this is sent.</li>
+<p>A service that requires a key or token receives it when the app checks the connection or uses the service. The app saves keys in Keychain. <a href="https://support.apple.com/en-us/109016">iCloud Keychain</a> can sync them across your devices. Remove the key in Settings and revoke it with the service if you want to invalidate it.</p>
+<h2 id="ai">If you choose external AI</h2>
+<p><strong>If you use several devices</strong>, update Asterism on all of them before connecting a service. API keys and model choices can sync to a device running an older version. If you previously selected external AI there, that version may still send material automatically. Check the settings on each device. You can revoke the key with the provider.</p>
+<p><strong>In version 1.0</strong>, external AI is off by default. If you connect and select an external provider, Asterism can automatically send a JPEG image up to 640 pixels on its longest side and up to 600 characters of text read from the image. When reading text and links is enabled, it may also send the title and up to 4,000 characters of text. Requests can include up to 40 tag names, your instruction and the app’s instructions. Select on-device analysis on that device to stop automatic transfers.</p>
+<p><strong>In version 1.3.1</strong>, you can connect OpenAI or Claude by Anthropic. Asterism never switches to external AI automatically.</p>
+<p>When you select <strong>Show models</strong>, the app uses your API key to fetch a list of models. If you confirm a test, it sends a sample description of a chair. After a successful test, the app saves your key and model selection. The test uses nothing from your library.</p>
+<p>When you choose <strong>Analyze with…</strong> on an item in Everything, you see the service, model, language and what will be sent. This is either an excerpt of up to 4,000 characters or a JPEG image of up to 640 pixels on the longer side. Check for names, faces and text in pictures. When you approve, the app sends the material shown directly to the chosen service with your API key, model selection and instructions for suggesting a title, summary and tags. Each new analysis in this version needs your approval.</p>
+<p>You choose which suggestions to save in your library. The app keeps a monthly count of successful analyses and their tokens for each service on the device. When it counts the first analysis in a new month, it replaces the previous month’s totals for that service. The count may differ from the provider’s billing records.</p>
+<p>Your provider may charge for requests and associate them with your API account. Asterism asks OpenAI not to store the response. OpenAI may keep abuse monitoring logs containing content for up to 30 days by default. Anthropic normally deletes API inputs and outputs within 30 days. Contractual, safety and legal exceptions can apply. You can cancel before sending. Contact the provider about data already sent. See the retention details for <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI</a> and <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic</a>.</p>
+<h2 id="controls">Reminders, sharing and deletion</h2>
+<p>When you select <strong>Choose a Reminders list</strong>, Asterism requests full access to Apple Reminders to display writable lists and create reminders. Others who share the list can see what you add.</p>
+<ul>
+<li><strong>Reminder.</strong> When you confirm, the title is saved to the list. If you choose a time, the app adds a due date and alert. For an item in Everything, it also adds a link back to the item in Asterism. This link includes the item ID.</li>
+<li><strong>Shopping list.</strong> Each checked ingredient becomes a separate reminder. The recipe title and source link stay in Asterism.</li>
 </ul>
-<p>Each of these services handles what it receives under its own privacy policy. Keys are stored in iCloud Keychain, which is end-to-end encrypted and syncs them only to your own devices. None of them are shared with the developer.</p>
-
-<h2>Photos and files</h2>
-<p>Asterism only reads the photos and files you pick to import.</p>
-
-<h2>Deleting your data</h2>
-<p>Delete items in the app, or remove the app. To remove the synced copy, delete Asterism's data in Settings → [your name] → iCloud → Manage Storage.</p>
-
-<h2>Children</h2>
-<p>Asterism does not knowingly collect information from anyone, including children.</p>
-
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date.</p>
-
-<h2>Contact</h2>
-<p>Martin Stomberg. Questions about privacy: <a href="mailto:studio@engsvik.com?subject=Asterism%20privacy">studio@engsvik.com</a>.</p>
+<p>You can change access to Reminders and Photos in system settings.</p>
+<p>When you share or export, you choose the recipient or destination. A full library backup can include hidden Spaces and Trash. You need to unlock all locked Spaces first. A cloud folder may sync the copy.</p>
+<p>You can restore or delete items in <strong>Settings → Trash</strong>. When the library becomes active, version 1.3.1 normally removes items that have been in Trash for more than 30 days. Deletions can sync through iCloud. Manage reminders, originals in other services and exported copies separately.</p>
+<p>An item can be read-only when several versions share the same identifier. You can review the versions and choose to move extras to Trash. Asterism then keeps the original identifier with each extra copy so it can be recovered after a sync conflict. In 1.3.1, these extra copies stay until you restore or delete them. Older app versions on other devices may still remove them after 30 days. Update all your devices before cleaning up.</p>
+<h2 id="analytics">Analytics from Apple</h2>
+<p>If you have opted to share diagnostics and usage information, your app opens may contribute to <a href="https://developer.apple.com/help/app-store-connect-analytics/engagement/app-retention/">aggregate retention figures in App Store Connect</a>. Apple shows these to the developer only when enough users have opted in.</p>
+<h2 id="contact">Contact and your rights</h2>
+<p>Martin Stomberg is responsible for handling support requests. Email <a href="mailto:studio@engsvik.com">studio@engsvik.com</a> with privacy questions or to request deletion. <strong>Send feedback</strong> opens an email draft with the app version, build number, system version and language. You can remove those details before sending. Martin uses your sender address and the information you send to answer your request and follow up.</p>
+<p>You can request access to personal data, a copy, correction, erasure or restriction of processing. In certain cases, you may also object and request data portability. You can lodge a complaint with your data protection authority. In Sweden this is the <a href="https://www.imy.se/en/complaint">Swedish Authority for Privacy Protection, IMY</a>.</p>
 </main>
-<footer class="wrap"><span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps at <span class="family-name">Engsvik</span></a></span><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer></body></html>
+<footer class="wrap"><span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps at <span class="family-name">Engsvik</span></a></span><a href="support.html" hreflang="en">Support</a><a href="sv/privacy.html" hreflang="sv" lang="sv">Svenska</a></footer>
+</body>
+</html>
