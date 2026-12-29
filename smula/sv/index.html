@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Välj från dina egna restaurangtips. Fråga en vän i chatten och kom ihåg vad du vill beställa igen. För iPhone, iPad och Mac.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Smula – Spara restaurangtips</title>
+<link rel="canonical" href="https://engsvik.com/smula/sv/">
+<link rel="alternate" hreflang="en" href="https://engsvik.com/smula/">
+<link rel="alternate" hreflang="sv" href="https://engsvik.com/smula/sv/">
+<link rel="alternate" hreflang="x-default" href="https://engsvik.com/smula/">
+<link rel="icon" type="image/png" href="../images/icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script defer src="../example.js"></script>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smula – Spara restaurangtips">
+<meta property="og:description" content="Välj från dina egna restaurangtips. Fråga en vän i chatten och kom ihåg vad du vill beställa igen. För iPhone, iPad och Mac.">
+<meta property="og:url" content="https://engsvik.com/smula/sv/">
+<meta property="og:image" content="https://engsvik.com/smula/images/icon.png">
+</head>
+<body data-places='[["Le Petit Coq","Franskt"],["Gröna Gaffeln","Vegetariskt"],["Seoul Garden","Koreanskt"]]'>
+<a class="skip" href="#main">Vidare till innehållet</a>
+<header class="wrap mast">
+<a class="brand" href="index.html"><b>Smula</b> <span>Spara restaurangtips</span></a>
+<nav><a class="about" href="index.html" aria-current="page">Om appen</a><a class="support" href="support.html">Support</a><a class="privacy" href="privacy.html">Integritet</a><a class="lang" href="../index.html" hreflang="en" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2C6 8 6 16 12 22M12 2c6 6 6 14 0 20"/></svg>English</a></nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div class="hero-copy">
+<h1>Var äter vi <em>i kväll?</em></h1>
+<p class="lead">Spara ställen du vill testa. När det är dags att välja kan du prova ett nytt tips eller gå tillbaka för den där ramen som var så god sist.</p>
+<a class="primary" href="#demo">Prova ett middagsval<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+<p class="platforms">För iPhone, iPad och Mac. Den första versionen blir gratis.</p>
+</div>
+<figure class="photo"><div class="screen"><img width="1206" height="2622" src="../images/sv-val.png" alt="I Min lista står Le Petit Coq och tonkotsu ramen på Sakura Ramen Bar sida vid sida." fetchpriority="high"></div></figure>
+</section>
+<section class="demo" id="demo">
+<div class="example wrap">
+<div class="words">
+<h2>Vad låter godast?</h2>
+<p>Din vän vill veta. Behåll kvällens förslag eller byt ut det första. Se precis vilken text du skulle kunna skicka.</p>
+<p class="note">Din vän kan svara i er vanliga chatt utan att hämta Smula. Ingenting skickas från den här sidan.</p>
+</div>
+<div class="slip">
+<div class="slip-in">
+<h3>Prova med en exempellista</h3>
+<div class="pick"><i>A</i><div id="new" aria-live="polite" aria-atomic="true"><b id="name">Le Petit Coq</b><span>Vill testa · <span id="kind">Franskt</span></span></div></div>
+<div class="pick"><i>B</i><div><b>Tonkotsu ramen</b><span>Beställ igen · Sakura Ramen Bar</span></div></div>
+<button class="swap" id="swap" type="button" aria-controls="new text" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h-9A8 8 0 0 0 3 14M16 2l4 4-4 4M4 18h9a8 8 0 0 0 8-8M8 14l-4 4 4 4"/></svg>Byt första förslaget</button>
+<hr>
+<h4>Så här ser frågan ut</h4>
+<pre id="text">Var ska vi äta?
+
+A. Le Petit Coq, Stockholm
+B. Tonkotsu ramen på Sakura Ramen Bar, Stockholm
+
+Vilket väljer du? Svara gärna med namnet.</pre>
+<button class="clip" id="clip" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 15a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg>Kopiera texten</button>
+<p aria-live="polite" id="notice" data-copied="Texten är kopierad." data-manual="Texten är markerad. Kopiera med din enhet."></p>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap memory">
+<div class="copy">
+<h2>En gång till, <em>tack.</em></h2>
+<p>Bocka av middagen och markera vad du gärna beställer igen. Nästa gång står rätten överst på restaurangens sida. Trycker du på Logga igen är namnet redan ifyllt.</p>
+<a href="support.html#dish" class="arrow-link">Hur hittar jag tillbaka till en rätt?</a>
+</div>
+<figure class="photo"><div class="screen"><img width="1206" height="2622" src="../images/sv-ratt.png" alt="Sakura Ramen Bar med rätten Tonkotsu ramen och knappen Logga igen." loading="lazy"></div></figure>
+</section>
+<section class="wrap finish">
+<div><h2>Det räcker med ett namn.</h2></div>
+<div><p>Skriv in ett tips utan konto eller platsåtkomst. Har du redan en lista i Google Maps kan du börja med en export från Google Takeout. Dina ställen och besök sparas på din enhet.</p><a class="primary" href="support.html">Så kommer du igång</a></div>
+</section>
+<section class="contact"><p>Smula är under utveckling. Har du en fråga eller idé? <a href="mailto:studio@engsvik.com">Mejla Martin</a></p></section>
+</main>
+<footer><div class="wrap footer-inner">
+<p><span class="word">Smula</span> © Martin Stomberg · <a class="all-apps" href="../../sv/">Alla appar</a></p>
+<div class="footnav"><a class="about" href="index.html" aria-current="page">Om appen</a><a class="support" href="support.html">Support</a><a class="privacy" href="privacy.html">Integritet</a></div>
+</div></footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 20px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600}
 .brand img{width:30px;height:auto}
 nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
@@ -32,3 +32,14 @@ footer{margin:72px 0 40px;padding-top:20px;border-top:1px solid var(--line);colo
 footer a{color:var(--muted)}
 .mark-dark{display:none}
 @media (prefers-color-scheme:dark){.mark-light{display:none}.mark-dark{display:inline}}
+header.top{flex-wrap:wrap;gap:8px 18px}
+header.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px}
+header.top nav a{display:inline-flex;align-items:center;min-height:44px;margin-left:0}
+header.top nav a:hover,header.top nav a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:520px){
+  header.top{padding-block:18px 4px;gap:6px}
+  header.top nav{width:100%;column-gap:13px}
+  header.top nav a{font-size:14px}
+  h1{margin-top:24px;overflow-wrap:anywhere}
+  .doc a{overflow-wrap:anywhere}
+}

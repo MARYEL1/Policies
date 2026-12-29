@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfaf5">
+  <title>Flyttlista för hyresrätt, bostadsrätt och hus | Folio</title>
+  <meta name="description" content="Var lade du kontraktet? Vem ringer du om kranen läcker? Samla det du vill slippa leta efter när flyttlådorna är uppackade.">
+  <link rel="canonical" href="https://engsvik.com/folio/sv/flyttlista.html">
+  <link rel="alternate" hreflang="sv" href="https://engsvik.com/folio/sv/flyttlista.html">
+  <link rel="alternate" hreflang="en" href="https://engsvik.com/folio/moving-checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://engsvik.com/folio/moving-checklist.html">
+  <meta property="og:title" content="Flyttlista för hyresrätt, bostadsrätt och hus | Folio">
+  <meta property="og:description" content="Var lade du kontraktet? Vem ringer du om kranen läcker? Samla det du vill slippa leta efter när flyttlådorna är uppackade.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://engsvik.com/folio/images/AppIcon.png">
+  <meta property="og:url" content="https://engsvik.com/folio/sv/flyttlista.html">
+  <link rel="icon" type="image/png" href="../images/AppIcon.png">
+  <link rel="apple-touch-icon" href="../images/AppIcon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../folio.js"></script>
+</head>
+<body class="moving">
+<a class="skip" href="#content">Till innehållet</a>
+<header class="wrap head">
+  <a class="brand" href="index.html" aria-label="Folio startsida"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/AppIcon-Dark.png"><img alt="" src="../images/AppIcon.png" width="43" height="43"></picture>Folio</a>
+  <nav aria-label="Huvudmeny"><a href="flyttlista.html" aria-current="page">Flyttlista</a><a href="support.html">Hjälp</a><a class="locale" lang="en" hreflang="en" href="../moving-checklist.html">English</a></nav>
+</header>
+<main id="content"><article class="reading">
+  <h1>Flyttlista för nya hemmet</h1>
+  <p class="intro">Var lade du kontraktet? Vem ringer du om kranen läcker? Samla det du vill slippa leta efter när flyttlådorna är uppackade.</p>
+  <p class="document-note"><small>Bocka av det du har gjort. Kopiera eller skriv ut listan innan du lämnar sidan. I Folio kan du fortsätta med bockarna kvar.</small></p>
+  <div class="progress-area" hidden>
+    <progress max="12" value="0" aria-label="Klara punkter"></progress>
+    <span class="progress-readout" role="status"><span id="done-count">0</span> av 12</span>
+  </div>
+  <form id="checklist" autocomplete="off">
+    <section>
+      <h2>Innan du får nycklarna</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Spara det påskrivna kontraktet</strong>Samla hyresavtal eller köpekontrakt och alla bilagor. Ge varje fil ett namn du känner igen.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Lägg in första boendekostnaden</strong>Skriv upp hyran, avgiften eller betalningen på lånet och när den ska vara betald. Håll lånebelopp och månadsbetalning isär.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Leta fram elavtalen</strong>Se vad som ingår i hyran eller avgiften. Spara uppgifter för elhandel och elnät om du har egna avtal.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Kolla startdatum för försäkring och bredband</strong>Spara försäkringsbrev och orderbekräftelse med startdatum och kontaktuppgifter.</span></label>
+    </section>
+    <section>
+      <h2>På flyttdagen</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Spara besiktningsprotokollet</strong>Spara protokollet tillsammans med daterade bilder. Anteckna vad som behöver följas upp.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Räkna nycklar och brickor</strong>Anteckna hur många du fick och var du beställer fler. Lämna portkoder utanför delade anteckningar.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Fäst en kontakt för felanmälan</strong>Spara telefonnummer och e-post till värden, föreningen, förvaltaren eller hantverkaren.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Spara boendeportalen</strong>Använd adressen till den öppna inloggningssidan. Utelämna lösenord, engångskoder och personliga inloggningslänkar.</span></label>
+    </section>
+    <section>
+      <h2>När du flyttat in</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Samla boendeinfo</strong>Skriv hur du bokar tvättstugan, var du sorterar avfall och vilket förråd som hör till bostaden.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Koppla första fakturan till rätt avtal</strong>Spara originalet. När du har betalat via banken kan du anteckna datum och faktiskt belopp en gång.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Samla kvitton och manualer</strong>Börja med ett nytt köp. Skriv upp priset och eventuellt garantidatum enligt villkoren.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Prova att hitta tillbaka</strong>Sök efter elbolaget eller ett ord i hyresavtalet. Fäst det du använder ofta.</span></label>
+    </section>
+  </form>
+  <div class="controls" hidden>
+    <button type="button" class="action" id="copy">Kopiera listan</button>
+    <button type="button" class="secondary" id="print">Skriv ut</button>
+  </div>
+  <p role="status" id="copy-status" data-success="Listan har kopierats." data-fallback="Välj Kopiera för att spara den markerade texten."></p>
+  <textarea id="copy-fallback" rows="11" hidden readonly aria-label="Lista att kopiera"></textarea>
+
+  <section class="continue">
+    <h2>Fortsätt där du slutade</h2>
+    <p>Kopiera listan ovan. Öppna <strong>Plan → Nytt projekt</strong> i Folio och ge projektet ett namn. Klistra in listan under <strong>Checklista</strong>. Ta bort rader du inte behöver och välj <strong>Spara</strong>.</p>
+    <p>Du kan också spara hyreskontraktet i <strong>Dokument → Kontrakt</strong> och fästa det på Start.</p>
+    <a class="contact-link" href="index.html">Prova exempelhemmet<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <a class="contact-link" href="underhallsplan.html">Se underhållsplanen<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </section>
+</article>
+</main>
+<footer class="wrap">
+  <span>© 2026 Martin Stomberg · <a class="all-apps" href="../../sv/">Alla appar</a></span>
+  <nav aria-label="Mer om Folio"><a href="flyttlista.html" aria-current="page">Flyttlista</a><a href="underhallsplan.html">Underhållsplan</a><a href="support.html">Hjälp</a><a href="privacy.html">Integritet</a></nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfaf5">
+  <title>Underhållsplan för lägenhet och hus | Folio</title>
+  <meta name="description" content="Välj några påminnelser som passar ditt hem. Intervallen är förslag. Följ anvisningarna för din utrustning och din bostad.">
+  <link rel="canonical" href="https://engsvik.com/folio/sv/underhallsplan.html">
+  <link rel="alternate" hreflang="sv" href="https://engsvik.com/folio/sv/underhallsplan.html">
+  <link rel="alternate" hreflang="en" href="https://engsvik.com/folio/upkeep-checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://engsvik.com/folio/upkeep-checklist.html">
+  <meta property="og:title" content="Underhållsplan för lägenhet och hus | Folio">
+  <meta property="og:description" content="Välj några påminnelser som passar ditt hem. Intervallen är förslag. Följ anvisningarna för din utrustning och din bostad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://engsvik.com/folio/images/AppIcon.png">
+  <meta property="og:url" content="https://engsvik.com/folio/sv/underhallsplan.html">
+  <link rel="icon" type="image/png" href="../images/AppIcon.png">
+  <link rel="apple-touch-icon" href="../images/AppIcon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../folio.js"></script>
+</head>
+<body class="upkeep">
+<a class="skip" href="#content">Till innehållet</a>
+<header class="wrap head">
+  <a class="brand" href="index.html" aria-label="Folio startsida"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/AppIcon-Dark.png"><img alt="" src="../images/AppIcon.png" width="43" height="43"></picture>Folio</a>
+  <nav aria-label="Huvudmeny"><a href="flyttlista.html">Flyttlista</a><a href="support.html">Hjälp</a><a class="locale" lang="en" hreflang="en" href="../upkeep-checklist.html">English</a></nav>
+</header>
+<main id="content"><article class="reading">
+  <h1>En enkel underhållsplan</h1>
+  <p class="intro">Välj några påminnelser som passar ditt hem. Intervallen är förslag. Följ anvisningarna för din utrustning och din bostad.</p>
+  <p class="document-note"><small>Bocka av det du har gjort. Kopiera eller skriv ut listan innan du lämnar sidan. I Folio kan du fortsätta med bockarna kvar.</small></p>
+  <div class="progress-area" hidden>
+    <progress max="12" value="0" aria-label="Klara punkter"></progress>
+    <span class="progress-readout" role="status"><span id="done-count">0</span> av 12</span>
+  </div>
+  <form id="checklist" autocomplete="off" data-copy-sections>
+    <section>
+      <h2>Varje månad</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Testa brandvarnarna</strong>Använd testknappen på varje brandvarnare.</span></label>
+    </section>
+    <section>
+      <h2>Var tredje månad</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Se över köksfläktens filter</strong>Spara filtermodell och skötselråd tillsammans med manualen.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Se över golvbrunnar och vattenlås</strong>Ha numret till felanmälan till hands om du behöver hjälp.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Se över tvättmaskinens filter</strong>Leta fram skötselråden för just din modell.</span></label>
+    </section>
+    <section>
+      <h2>Varje år</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Gå igenom hemförsäkringen</strong>Spara försäkringsbrevet, notera förnyelsedatumet och koppla försäkringsbolaget till kostnaden.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Planera skötsel av kyl och frys</strong>Titta i manualen efter råd om rengöring och avfrostning.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Gå igenom ventilationens skötselplan</strong>Ta reda på vad du ansvarar för och vem som sköter resten.</span></label>
+    </section>
+    <section>
+      <h2>För lägenheten</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Se efter läckor i februari</strong>Spara numret för felanmälan när du tittar under diskbänken och handfatet.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Se över balkongens avrinning i april</strong>Har du balkong kan du spara värdens eller föreningens anvisningar för skötseln.</span></label>
+    </section>
+    <section>
+      <h2>För huset</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Se över ventilationsfilter varje halvår</strong>Anteckna mått och spara länken för nästa beställning.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Planera värmeservice i september</strong>Samla senaste serviceprotokollet och kontaktuppgifter till installatören.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Planera översyn av hängrännor i oktober</strong>Skriv upp när de senast sågs över och av vem.</span></label>
+    </section>
+  </form>
+  <div class="controls" hidden>
+    <button type="button" class="action" id="copy">Kopiera listan</button>
+    <button type="button" class="secondary" id="print">Skriv ut</button>
+  </div>
+  <p role="status" id="copy-status" data-success="Listan har kopierats." data-fallback="Välj Kopiera för att spara den markerade texten."></p>
+  <textarea id="copy-fallback" rows="11" hidden readonly aria-label="Lista att kopiera"></textarea>
+  <p><small>Månadsintervallet för brandvarnare följer <a href="https://www.mcf.se/sv/rad-till-privatpersoner/brandsakerhet/brandsakerhet-i-hemmet/brandskyddsutrustning-i-hemmet/brandvarnare/">råden från Myndigheten för civilt försvar</a>.</small></p>
+  <section class="continue">
+    <h2>Fortsätt där du slutade</h2>
+    <p>Kopiera listan ovan. Öppna <strong>Plan → Nytt projekt</strong> i Folio och ge projektet ett namn. Klistra in listan under <strong>Checklista</strong>. Ta bort rader du inte behöver och välj <strong>Spara</strong>.</p>
+    <p>Projektet sparar en vanlig lista. Vill du att en uppgift ska återkomma? Välj i stället <strong>Plan → + → Förslag på underhåll</strong> för den uppgiften.</p>
+    <a class="contact-link" href="index.html">Prova exempelhemmet<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <a class="contact-link" href="flyttlista.html">Öppna flyttlistan<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </section>
+</article>
+</main>
+<footer class="wrap">
+  <span>© 2026 Martin Stomberg · <a class="all-apps" href="../../sv/">Alla appar</a></span>
+  <nav aria-label="Mer om Folio"><a href="flyttlista.html">Flyttlista</a><a href="underhallsplan.html" aria-current="page">Underhållsplan</a><a href="support.html">Hjälp</a><a href="privacy.html">Integritet</a></nav>
+</footer>
+</body>
+</html>

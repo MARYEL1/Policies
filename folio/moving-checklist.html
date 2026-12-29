@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfaf5">
+  <title>Moving checklist for tenants and homeowners | Folio</title>
+  <meta name="description" content="You know where the boxes go. Make it just as easy to find the lease, the first bill and the number to call when a tap leaks.">
+  <link rel="canonical" href="https://engsvik.com/folio/moving-checklist.html">
+  <link rel="alternate" hreflang="sv" href="https://engsvik.com/folio/sv/flyttlista.html">
+  <link rel="alternate" hreflang="en" href="https://engsvik.com/folio/moving-checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://engsvik.com/folio/moving-checklist.html">
+  <meta property="og:title" content="Moving checklist for tenants and homeowners | Folio">
+  <meta property="og:description" content="You know where the boxes go. Make it just as easy to find the lease, the first bill and the number to call when a tap leaks.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://engsvik.com/folio/images/AppIcon.png">
+  <meta property="og:url" content="https://engsvik.com/folio/moving-checklist.html">
+  <link rel="icon" type="image/png" href="images/AppIcon.png">
+  <link rel="apple-touch-icon" href="images/AppIcon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="folio.js"></script>
+</head>
+<body class="moving">
+<a class="skip" href="#content">Skip to content</a>
+<header class="wrap head">
+  <a class="brand" href="index.html" aria-label="Folio home"><picture><source media="(prefers-color-scheme: dark)" srcset="images/AppIcon-Dark.png"><img alt="" src="images/AppIcon.png" width="43" height="43"></picture>Folio</a>
+  <nav aria-label="Main navigation"><a href="moving-checklist.html" aria-current="page" aria-label="Moving checklist"><span class="wide-nav">Moving </span>checklist</a><a href="support.html">Support</a><a class="locale" lang="sv" hreflang="sv" href="sv/flyttlista.html">Svenska</a></nav>
+</header>
+<main id="content"><article class="reading">
+  <h1>Your move-in checklist</h1>
+  <p class="intro">You know where the boxes go. Make it just as easy to find the lease, the first bill and the number to call when a tap leaks.</p>
+  <p class="document-note"><small>Tick what you have done. Copy or print the list before leaving this page. You can keep your ticks when you move it into Folio.</small></p>
+  <div class="progress-area" hidden>
+    <progress max="12" value="0" aria-label="Completed items"></progress>
+    <span class="progress-readout" role="status"><span id="done-count">0</span> of 12</span>
+  </div>
+  <form id="checklist" autocomplete="off">
+    <section>
+      <h2>Before you get the keys</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Save the signed agreement</strong>Keep the lease or purchase contract with any annexes. Give each file a title you will remember.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Add your first housing cost</strong>Note the rent, association fee or mortgage payment and its due date. Keep the outstanding loan balance separate.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Find your electricity agreements</strong>Check what is included in the rent or fee. Save the details of your electricity supplier and grid operator if you pay them separately.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Check insurance and broadband dates</strong>Keep your insurance policy and broadband order with their start dates and contact details.</span></label>
+    </section>
+    <section>
+      <h2>On moving day</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Save the handover record</strong>Keep the dated record, your own photos and a note of anything you need to follow up.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Make a note of keys and access tags</strong>Write down how many you received and where to order more. Keep access codes out of shared notes.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Pin a maintenance contact</strong>Save the landlord, building manager, housing association or tradesperson with a phone number and email.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Bookmark the resident portal</strong>Use the public sign-in page. Leave out passwords, one-time codes and personal sign-in links.</span></label>
+    </section>
+    <section>
+      <h2>Once you are in</h2>
+      <label class="todo"><input type="checkbox"><span><strong>Keep house rules handy</strong>Note how to book the laundry room, where to sort recycling and which storage unit belongs to you.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>File your first bill</strong>Keep the original. When you have paid through your bank, record the date and actual amount once.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Keep receipts and manuals</strong>Start with one new purchase. Add the price and the warranty end date from its terms, if applicable.</span></label>
+      <label class="todo"><input type="checkbox"><span><strong>Try finding it all again</strong>Search for your supplier or for a word in your lease. Pin the items you need most often.</span></label>
+    </section>
+  </form>
+  <div class="controls" hidden>
+    <button type="button" class="action" id="copy">Copy checklist</button>
+    <button type="button" class="secondary" id="print">Print</button>
+  </div>
+  <p role="status" id="copy-status" data-success="Copied your checklist." data-fallback="Select Copy to keep the highlighted text."></p>
+  <textarea id="copy-fallback" rows="11" hidden readonly aria-label="Checklist to copy"></textarea>
+
+  <section class="continue">
+    <h2>Pick up where you left off</h2>
+    <p>Copy the list above. In Folio, choose <strong>Plan → Add project</strong> and give your project a name. Paste the list under <strong>Checklist</strong>. Delete any lines you do not need and tap <strong>Save</strong>.</p>
+    <p>You can also save your lease under <strong>Documents → Contracts</strong> and pin it to Start.</p>
+    <a class="contact-link" href="index.html">Try the example home<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <a class="contact-link" href="upkeep-checklist.html">See the upkeep plan<svg class="line" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </section>
+</article>
+</main>
+<footer class="wrap">
+  <span>© 2026 Martin Stomberg · <a class="all-apps" href="../">All apps</a></span>
+  <nav aria-label="More about Folio"><a href="moving-checklist.html" aria-current="page">Moving checklist</a><a href="upkeep-checklist.html">Upkeep plan</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</footer>
+</body>
+</html>

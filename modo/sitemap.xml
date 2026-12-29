@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://maryel1.github.io/Policies/modo/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/sv/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/upkeep-checklist.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/sv/underhallsplan.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/support.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/sv/support.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://maryel1.github.io/Policies/modo/sv/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://engsvik.com/folio/</loc></url>
+  <url><loc>https://engsvik.com/folio/moving-checklist.html</loc></url>
+  <url><loc>https://engsvik.com/folio/privacy.html</loc></url>
+  <url><loc>https://engsvik.com/folio/support.html</loc></url>
+  <url><loc>https://engsvik.com/folio/sv/flyttlista.html</loc></url>
+  <url><loc>https://engsvik.com/folio/sv/</loc></url>
+  <url><loc>https://engsvik.com/folio/sv/privacy.html</loc></url>
+  <url><loc>https://engsvik.com/folio/sv/support.html</loc></url>
+  <url><loc>https://engsvik.com/folio/sv/underhallsplan.html</loc></url>
+  <url><loc>https://engsvik.com/folio/upkeep-checklist.html</loc></url>
 </urlset>

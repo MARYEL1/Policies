@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Choose from your own saved restaurants. Ask a friend in chat and remember what to order next time. For iPhone, iPad and Mac.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Smula – Save Places to Eat</title>
+<link rel="canonical" href="https://engsvik.com/smula/">
+<link rel="alternate" hreflang="en" href="https://engsvik.com/smula/">
+<link rel="alternate" hreflang="sv" href="https://engsvik.com/smula/sv/">
+<link rel="alternate" hreflang="x-default" href="https://engsvik.com/smula/">
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="example.js"></script>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smula – Save Places to Eat">
+<meta property="og:description" content="Choose from your own saved restaurants. Ask a friend in chat and remember what to order next time. For iPhone, iPad and Mac.">
+<meta property="og:url" content="https://engsvik.com/smula/">
+<meta property="og:image" content="https://engsvik.com/smula/images/icon.png">
+</head>
+<body data-places='[["Le Petit Coq","French"],["Gröna Gaffeln","Vegetarian"],["Seoul Garden","Korean"]]'>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+<a class="brand" href="index.html"><b>Smula</b> <span>Save Places to Eat</span></a>
+<nav><a class="about" href="index.html" aria-current="page">The app</a><a class="support" href="support.html">Support</a><a class="privacy" href="privacy.html">Privacy</a><a class="lang" href="sv/index.html" hreflang="sv" lang="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2C6 8 6 16 12 22M12 2c6 6 6 14 0 20"/></svg>Svenska</a></nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div class="hero-copy">
+<h1>Where to <em>tonight?</em></h1>
+<p class="lead">Save a restaurant you want to try. When it’s time to choose, go somewhere new or head back for that ramen you still think about.</p>
+<a class="primary" href="#demo">Try a dinner choice<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+<p class="platforms">For iPhone, iPad and Mac. The first release will be free.</p>
+</div>
+<figure class="photo"><div class="screen"><img width="1206" height="2622" src="images/en-val.png" alt="My list offers Le Petit Coq or tonkotsu ramen at Sakura Ramen Bar." fetchpriority="high"></div></figure>
+</section>
+<section class="demo" id="demo">
+<div class="example wrap">
+<div class="words">
+<h2>What sounds good?</h2>
+<p>Your friend wants to know. Keep tonight’s choices or swap the first one. See exactly what you could send.</p>
+<p class="note">Your friend can reply in your usual chat without installing Smula. This page sends nothing.</p>
+</div>
+<div class="slip">
+<div class="slip-in">
+<h3>Try a sample list</h3>
+<div class="pick"><i>A</i><div id="new" aria-live="polite" aria-atomic="true"><b id="name">Le Petit Coq</b><span>To try · <span id="kind">French</span></span></div></div>
+<div class="pick"><i>B</i><div><b>Tonkotsu ramen</b><span>Order again · Sakura Ramen Bar</span></div></div>
+<button class="swap" id="swap" type="button" aria-controls="new text" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h-9A8 8 0 0 0 3 14M16 2l4 4-4 4M4 18h9a8 8 0 0 0 8-8M8 14l-4 4 4 4"/></svg>Swap the first suggestion</button>
+<hr>
+<h4>Your message preview</h4>
+<pre id="text">Where should we eat?
+
+A. Le Petit Coq, Stockholm
+B. Tonkotsu ramen at Sakura Ramen Bar, Stockholm
+
+Send me your pick. The name is enough!</pre>
+<button class="clip" id="clip" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 15a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg>Copy text</button>
+<p aria-live="polite" id="notice" data-copied="Text copied." data-manual="Text selected. Copy it using your device."></p>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap memory">
+<div class="copy">
+<h2>Same again, <em>please.</em></h2>
+<p>Tick off dinner and mark a dish you’d order again. You’ll see the dish near the top of the restaurant page next time. Choose Log again to start a new visit with the dish filled in.</p>
+<a href="support.html#dish" class="arrow-link">How do I find a dish again?</a>
+</div>
+<figure class="photo"><div class="screen"><img width="1206" height="2622" src="images/en-ratt.png" alt="Sakura Ramen Bar shows Tonkotsu ramen with a Log again button." loading="lazy"></div></figure>
+</section>
+<section class="wrap finish">
+<div><h2>One name is enough.</h2></div>
+<div><p>Save a tip without an account or location access. Already have a list in Google Maps? Start with a Google Takeout export. Your places and visits stay on your device.</p><a class="primary" href="support.html">How to get started</a></div>
+</section>
+<section class="contact"><p>Smula is in development. Have a question or idea? <a href="mailto:studio@engsvik.com">Email Martin</a></p></section>
+</main>
+<footer><div class="wrap footer-inner">
+<p><span class="word">Smula</span> © Martin Stomberg · <a class="all-apps" href="../">All apps</a></p>
+<div class="footnav"><a class="about" href="index.html" aria-current="page">The app</a><a class="support" href="support.html">Support</a><a class="privacy" href="privacy.html">Privacy</a></div>
+</div></footer>
+</body>
+</html>

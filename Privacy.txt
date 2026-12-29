@@ -8,7 +8,7 @@ What Gifter stores
 The people, gifts, ideas, notes, photos, occasions and gift history you add. These are stored on your device and, when iCloud is on, synced through your private iCloud account, run by Apple under Apple's privacy policy (https://www.apple.com/legal/privacy/). The developer cannot see or access them.
 
 Shared wishlists
-If you share a list, Apple's iCloud sharing makes the list's contents available to the people you invite, and their changes come back to you. You choose who is invited and can stop sharing at any time. People you invite see the name on their Apple Account as iCloud shows it.
+If you share a list, Apple's iCloud sharing makes the list's contents available to the people you invite, and their changes come back to you. You choose who is invited and can stop sharing at any time. People you invite can see the name on your Apple Account as iCloud displays it.
 
 Saving from Safari
 When you share a web page to Gifter, the page is loaded to suggest a title and a price, as a browser would. Nothing else is sent.
