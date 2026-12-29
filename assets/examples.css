@@ -164,7 +164,7 @@
   background: white; color: #172240; border-radius: 999px;
   font-weight: 700; text-decoration: none; min-height: 50px;
 }
-.hero .try-link + .button { margin: .8rem 0 0 0; color: white; background: #09172d59; padding: .75rem 1rem; text-decoration: underline; text-underline-offset: .24em; }
+.hero .try-link + .button { margin: .8rem 0 0 0; color: white; background: #09172d80; padding: .75rem 1rem; text-decoration: underline; text-underline-offset: .24em; }
 .xp-costs .xp { max-width: 720px; margin: 0 auto clamp(3rem,7vw,6rem); }
 .xp-page[data-brand="gifter"], .xp-page[data-brand="boxie"] { margin-top: 2rem; }
 .xp-page:target { outline: none; }
