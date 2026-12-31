@@ -66,6 +66,19 @@ async function reference(id, read) {
   }
 }
 
+// Contribution images use a versioned public object and a separate credit
+// record. Do not fetch arbitrary addresses or unpublished uploads.
+function photoURL(id, fields, credits) {
+  const value = string(fields.Image_source);
+  if (value.toLowerCase() === "github") return "https://raw.githubusercontent.com/MARYEL1/Tender/main/Photos/" + id + ".jpg";
+  const prefix = "https://firebasestorage.googleapis.com/v0/b/tender-25289.firebasestorage.app/o/PublishedContributions%2F";
+  if (!value.startsWith(prefix) || value !== string(credits?.imageURL)
+      || !string(credits?.imageOwner).trim() || !string(credits?.imageLicense).trim()) return null;
+  const uuid = "[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}";
+  const path = new RegExp("^" + uuid + "%2F[1-9][0-9]{0,9}\\.jpg\\?alt=media&token=" + uuid + "$");
+  return path.test(value.slice(prefix.length)) ? value : null;
+}
+
 async function load(id, read = documentFields) {
   if (!isID(id, 5)) throw Error(invalid);
   const fields = await read("Recipes", id);
@@ -127,8 +140,7 @@ async function load(id, read = documentFields) {
     contributor: string(by?.name), sourceName: string(by?.sourceTitle), sourceLink: safeLink(string(by?.sourceURL)),
     imageOwner: [string(by?.imageOwner), string(by?.imageLicense)].filter(Boolean).join(" · "),
     license: safeLink(string(by?.imageLicenseURL)),
-    photo: string(fields.Image_source).toLowerCase() === "github"
-      ? "https://raw.githubusercontent.com/MARYEL1/Tender/main/Photos/" + id + ".jpg" : null
+    photo: photoURL(id, fields, by)
   };
 }
 
