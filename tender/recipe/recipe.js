@@ -44,7 +44,10 @@ function amount(row, servings, metric) {
   if (factor && !metric) { value *= factor / oz; unit = "oz"; }
   else if (unit === "oz") { value *= oz; unit = "cl"; }
   if (!Number.isFinite(value) || value === 0) return unit;
-  const label = String(Number(value.toFixed(2))).replace(/^0\./, ".");
+  // Keep tiny doses visible when converting to ounces, as in Tender and the App Clip.
+  const rounded = Math.abs(value) < .01 ? Number(value.toPrecision(2)) : Number(value.toFixed(2));
+  const digits = Math.abs(rounded) < .0001 ? rounded.toExponential() : String(rounded);
+  const label = digits.replace(/^0\./, ".");
   return [label, unit].filter(Boolean).join(" ");
 }
 
