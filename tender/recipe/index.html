@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="apple-itunes-app" content="app-clip-bundle-id=com.martin.Tender.Clip">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://raw.githubusercontent.com; connect-src https://firestore.googleapis.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Shared recipe · Tender</title>
+  <meta name="description" content="Read a shared Tender cocktail recipe, adjust the servings and switch between metric and US units.">
+  <link rel="icon" href="../images/icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="recipe.css">
+  <script defer src="recipe.js"></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="../"><img src="../images/icon.png" alt="">Tender</a>
+    <a class="open" id="open" hidden>Open in Tender <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <div role="status" id="notice">
+      <h1 id="notice-title">Opening recipe…</h1>
+      <p id="message"></p>
+      <noscript>Turn on JavaScript to read the shared recipe in your browser.</noscript>
+      <button id="retry" hidden>Try again</button>
+    </div>
+    <article id="recipe" hidden>
+      <div class="intro">
+        <figure id="hero" hidden>
+          <img width="720" height="720" id="photo" alt="">
+          <figcaption id="credit"></figcaption>
+        </figure>
+        <div>
+          <p id="source"></p>
+          <h1 id="title"></h1>
+          <p id="method"></p>
+          <button type="button" id="share">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/></svg>
+            Share recipe
+          </button>
+          <span id="feedback" role="status"></span>
+        </div>
+      </div>
+      <div class="parts">
+        <section>
+          <h2>Ingredients</h2>
+          <div class="controls">
+            <div class="group">
+              <button id="less" type="button" aria-label="One less serving" disabled>−</button>
+              <output id="count" aria-live="polite">1 drink</output>
+              <button id="more" type="button" aria-label="One more serving">+</button>
+            </div>
+            <div class="group" role="group" aria-label="Measurements">
+              <button id="metric" aria-pressed="true" type="button">Metric</button>
+              <button id="oz" aria-pressed="false" type="button">oz</button>
+            </div>
+          </div>
+          <ul id="rows"></ul>
+          <p class="hint" id="batch" hidden>Batch preparations keep their original quantities.</p>
+        </section>
+        <section>
+          <h2>How to make it</h2>
+          <p class="copy" id="steps"></p>
+          <p class="copy" id="extra"></p>
+          <a id="original" rel="noopener noreferrer" hidden>Original recipe ↗</a>
+          <div id="credits"></div>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap"><a href="../">Tender</a> · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer>
+</body>
+</html>

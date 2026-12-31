@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["NZND4L6BS5.com.martin.Tender"],
+        "components": [{ "/": "/tender/recipe/", "?": { "id": "?????*" } }]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["NZND4L6BS5.com.martin.Tender.Clip"]
+  }
+}
